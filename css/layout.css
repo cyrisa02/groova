@@ -1,0 +1,50 @@
+/* ============================================================
+   layout.css — conteneur, sections, grilles
+   ============================================================ */
+@layer layout {
+  .container {
+    width: 100%;
+    max-width: var(--container);
+    margin-inline: auto;
+    padding-inline: var(--gutter);
+  }
+
+  .section {
+    padding-block: var(--space-section);
+  }
+
+  .section--alt {
+    background: var(--beige-200);
+  }
+
+  .section__header {
+    display: grid;
+    gap: var(--space-3);
+    text-align: center;
+    margin-bottom: var(--space-8);
+    max-width: 720px;
+    margin-inline: auto;
+  }
+
+  .section__header p {
+    margin-inline: auto;
+    color: var(--choco-700);
+  }
+
+  /* Skip link */
+  .skip-link {
+    position: absolute;
+    top: -100px;
+    left: 1rem;
+    z-index: 999;
+    padding: var(--space-3) var(--space-4);
+    background: var(--terracotta-500);
+    color: #fff;
+    border-radius: var(--radius-sm);
+    font-weight: 600;
+    transition: top var(--dur-fast) var(--ease-out);
+  }
+  .skip-link:focus {
+    top: 1rem;
+  }
+}
